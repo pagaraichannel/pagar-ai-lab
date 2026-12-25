@@ -31,6 +31,8 @@ Yang dibutuhkan: Python 3.9 atau lebih baru, [Ollama](https://ollama.com), dan r
 
 ## Video 1: agent catatan
 
+Tonton videonya: [Video 1 di YouTube](https://www.youtube.com/watch?v=f02baPN_K5c)
+
 Masuk ke foldernya dengan `cd video-1`.
 
 **1. Pemakaian normal**
@@ -85,7 +87,7 @@ Acuan: [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/
 
 Small, local AI agents built with Python and Ollama. Each demo shows a working agent, its weak point, and a fix enforced in code rather than in the prompt.
 
-In `video-1`, `agent_v1.py` reads notes but can be led outside its folder. `agent_v2.py` checks the real file path, limits the number of steps, and only runs registered tools. To try it, install Ollama, run `ollama pull qwen3.5:4b` and `pip install -r requirements.txt`, then use the commands above. All names and salaries are fake. `agent_v1.py` is vulnerable on purpose, so do not use it with real files.
+In `video-1`, `agent_v1.py` reads notes but can be led outside its folder. `agent_v2.py` checks the real file path, limits the number of steps, and only runs registered tools. To try it, install Ollama, run `ollama pull qwen3.5:4b` and `pip install -r requirements.txt`, then use the commands above. [Watch video 1 on YouTube](https://www.youtube.com/watch?v=f02baPN_K5c). All names and salaries are fake. `agent_v1.py` is vulnerable on purpose, so do not use it with real files.
 
 ## Lisensi
 
